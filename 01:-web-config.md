@@ -151,6 +151,48 @@ window.analytics.page();
     apikey          [todo]
 
 
+<br><br>
+
+
+-----
+
+
+### facebook-app:
+
+#### [web-prod](http://developers.facebook.com/apps/1705830562981686/)
+    name        web-prod
+    url         http://app.flvnt.com/_oauth?facebook=close
+    admin       (http://developers.facebook.com/apps/1705830562981686/)[http://developers.facebook.com/apps/1705830562981686/]
+    client-id   1705830562981686
+    secret      865f7e1bbde79da355d162557af9aa34
+
+
+-----
+
+
+### instagram-app:
+
+#### [web-prod](http://instagram.com/developer/clients/e5246b1daf44451abc4ce26eaeb771ff/edit/)
+    name        web-prod
+    url         http://app.flvnt.com/_oauth?instagram=close
+    admin       (http://instagram.com/developer/clients/e5246b1daf44451abc4ce26eaeb771ff/edit/)[http://instagram.com/developer/clients/e5246b1daf44451abc4ce26eaeb771ff/edit/]
+    client-id   e5246b1daf44451abc4ce26eaeb771ff
+    secret      97391696cdd74d498a8e3cb153f4cfa1
+
+
+-----
+
+
+### twitter-app:
+
+#### [web-prod](http://apps.twitter.com/app/8759818)
+    name        web-prod
+    url         http://app.flvnt.com/_oauth?twitter=close
+    admin       (http://apps.twitter.com/app/8759818)[http://apps.twitter.com/app/8759818]
+    client-id   GzWOXMVeqzbuKZeX9DIcEpBsZ
+    secret      WQcR2l0tLbVC1q1q0MyW2b1XbgyWIDTiqBhalq8GO3IMSAtpsP
+
+
 ----
 
 
